@@ -1,0 +1,32 @@
+.footer {
+  border-top: 1px solid oklch(0.512 0.095 93 / 0.08);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: 1.5rem;
+}
+
+.logo {
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold-dim);
+}
+
+.copy {
+  font-size: 0.75rem;
+  color: var(--ink-subtle);
+}
+
+@media (max-width: 480px) {
+  .inner {
+    flex-direction: column;
+    gap: 0.4rem;
+    text-align: center;
+  }
+}

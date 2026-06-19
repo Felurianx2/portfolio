@@ -1,0 +1,89 @@
+.writing {
+  background: var(--surface);
+  border-top: 1px solid oklch(0.512 0.095 93 / 0.40);
+}
+
+.sectionHead {
+  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+
+.heading {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3.8vw, 2.8rem);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+  color: var(--ink);
+}
+.heading span { color: var(--gold); }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+/* ── Card ───────────────────────────────────────────────────── */
+.card {
+  background: var(--surface-2);
+  border: 1px solid oklch(0.439 0.111 143 / 0.45);
+  border-radius: var(--r-md);
+  padding: clamp(1.4rem, 2.5vw, 2rem);
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  transition:
+    border-color 0.3s var(--ease-out-quart),
+    box-shadow 0.3s var(--ease-out-quart);
+}
+
+.card:hover {
+  border-color: var(--teal-border);
+  box-shadow: 0 4px 24px var(--teal-glow);
+}
+
+.platform {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--teal);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(0.95rem, 1.4vw, 1.15rem);
+  font-weight: 600;
+  letter-spacing: -0.018em;
+  color: var(--ink);
+  line-height: 1.35;
+  text-wrap: balance;
+}
+
+.excerpt {
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+  line-height: 1.7;
+  flex: 1;
+  text-wrap: pretty;
+}
+
+.readLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--teal);
+  margin-top: 0.25rem;
+  transition: gap 0.2s var(--ease-out-quart);
+}
+.readLink:hover { gap: 0.55rem; }
+
+/* ── Responsive ─────────────────────────────────────────────── */
+@media (max-width: 700px) {
+  .grid { grid-template-columns: 1fr; }
+}

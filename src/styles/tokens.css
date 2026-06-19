@@ -1,0 +1,60 @@
+/* ── Design Tokens ────────────────────────────────────────────── */
+/* Palette: #0C0D03 Pitch Black · #171B0D Carbon Black          */
+/*          #276124 Hunter Green · #5C320F Dark Walnut           */
+/*          #796519 Olive Bark                                    */
+:root {
+  /* ── Backgrounds ────────────────────────────────────────────── */
+  --bg:          oklch(0.08 0.000 0);       /* preto puro */
+  --surface:     oklch(0.12 0.004 122);    /* seções — preto com toque mínimo */
+  --surface-2:   oklch(0.17 0.006 122);    /* cards */
+  --surface-3:   oklch(0.23 0.008 122);    /* elementos elevados */
+
+  /* ── Ink ─────────────────────────────────────────────────────── */
+  --ink:         oklch(0.95 0.008 113);
+  --ink-muted:   oklch(0.65 0.012 120);
+  --ink-subtle:  oklch(0.43 0.008 120);
+
+  /* ── Olive Bark — #796519 — hierarquia, headings, stats ──────── */
+  --gold:        oklch(0.68 0.110 93);     /* brightened para texto */
+  --gold-dim:    oklch(0.512 0.095 93);    /* exato #796519        */
+  --gold-faint:  oklch(0.512 0.095 93 / 0.10);
+  --gold-border: oklch(0.512 0.095 93 / 0.30);
+  --gold-hover:  oklch(0.512 0.095 93 / 0.45);
+  --gold-glow:   oklch(0.512 0.095 93 / 0.16);
+
+  /* ── Hunter Green — #276124 — acento primário, links, chips ──── */
+  --teal:        oklch(0.60 0.130 143);    /* brightened para texto */
+  --teal-dim:    oklch(0.439 0.111 143);   /* exato #276124        */
+  --teal-faint:  oklch(0.439 0.111 143 / 0.10);
+  --teal-border: oklch(0.439 0.111 143 / 0.32);
+  --teal-hover:  oklch(0.439 0.111 143 / 0.50);
+  --teal-glow:   oklch(0.439 0.111 143 / 0.16);
+
+  /* ── Dark Walnut — #5C320F — warmth, chips alternativos ──────── */
+  --walnut:        oklch(0.55 0.090 56);   /* brightened para texto */
+  --walnut-dim:    oklch(0.364 0.077 56);  /* exato #5C320F        */
+  --walnut-faint:  oklch(0.364 0.077 56 / 0.10);
+  --walnut-border: oklch(0.364 0.077 56 / 0.32);
+
+  /* ── Typography ─────────────────────────────────────────────── */
+  --font-display: 'Unbounded', sans-serif;
+  --font-body:    'Figtree', sans-serif;
+
+  /* ── Radius ─────────────────────────────────────────────────── */
+  --r-sm:  6px;
+  --r-md:  12px;
+  --r-lg:  20px;
+  --r-xl:  28px;
+
+  /* ── Z-index ─────────────────────────────────────────────────── */
+  --z-base:    0;
+  --z-above:   10;
+  --z-sticky:  100;
+  --z-nav:     200;
+  --z-modal:   300;
+  --z-toast:   400;
+
+  /* ── Easing ─────────────────────────────────────────────────── */
+  --ease-out-expo:  cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+}

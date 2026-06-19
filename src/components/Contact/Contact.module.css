@@ -1,0 +1,102 @@
+.contact {
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  padding-block: clamp(6rem, 11vw, 10rem);
+}
+
+/* ambient glow under the content */
+.contact::before {
+  content: '';
+  position: absolute;
+  bottom: -20%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 70%;
+  height: 70%;
+  background: radial-gradient(
+    ellipse at center,
+    oklch(0.512 0.095 93 / 0.18) 0%,
+    oklch(0.439 0.111 143 / 0.08) 40%,
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+.inner {
+  position: relative;
+  z-index: 1;
+}
+
+.watermark {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: clamp(4rem, 14vw, 11rem);
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  color: oklch(0.95 0.008 113 / 0.035);
+  pointer-events: none;
+  user-select: none;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  max-width: 520px;
+  margin-inline: auto;
+}
+
+.heading {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  color: var(--ink);
+  text-wrap: balance;
+}
+.heading span { color: var(--gold); }
+
+.sub {
+  color: var(--ink-muted);
+  font-size: clamp(0.95rem, 1.05vw, 1.05rem);
+  max-width: 38ch;
+  text-wrap: pretty;
+}
+
+.socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+  margin-top: 0.5rem;
+}
+
+.socialBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: var(--ink-muted);
+  border: 1px solid oklch(0.60 0.010 120 / 0.45);
+  border-radius: var(--r-sm);
+  padding: 0.65em 1.15em;
+  transition:
+    color 0.2s,
+    border-color 0.2s,
+    background 0.2s;
+}
+.socialBtn:hover {
+  color: var(--gold);
+  border-color: var(--gold-hover);
+  background: var(--gold-faint);
+}
